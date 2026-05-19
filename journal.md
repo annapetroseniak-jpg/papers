@@ -1,3 +1,4 @@
+
 I am new
 I'm Daniel Ducharme, thanks for asking!
 
@@ -17,6 +18,8 @@ Some of the things they showed were, for example, that ...
 
 ## New results section
 Yay!!
+
+Reference 2 (1979)
 
 I hear the drums echoing tonight...
 Lots of wonderful figures were generated.
